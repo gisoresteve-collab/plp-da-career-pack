@@ -49,8 +49,7 @@ A Python and NumPy project involving rainfall data analysis and advisory outputs
 
 ## LinkedIn Capstone Post
 
-**Post link:** To be added after publishing the capstone project post on LinkedIn.
-
+**Post link:** [View my LinkedIn Capstone Project Post](https://lnkd.in/p/d3D6ub87)
 ## Contact
 
 Email: gisoresteve@gmail.com
