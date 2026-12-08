@@ -55,7 +55,19 @@ In my simulated PesaPap A/B testing project, Group B achieved a conversion rate 
 | Behavioural questions   | Practise answering using the STAR method             | Prepare 2 clear STAR responses             |
 | Interview communication | Practise giving concise, structured answers          | Complete another timed practice interview  |
 
-## 7. Overall Conclusion
+## 7. Mock Interview Recording
+
+The mock interview was recorded using Fathom AI.
+
+- **Recording platform:** Fathom AI
+- **Meeting platform:** Google Meet
+- **Recording date:** 8 December 2026
+- **Recording link:** [View Mock Interview Recording](https://fathom.video/share/yjvWAUqrJC_tZv_zXYcb4S6e7Hx1q9Fm)
+
+The Fathom AI summary was used to review the interview discussion,
+identify key technical topics and support my personal reflection.
+
+## 8. Overall Conclusion
 
 The mock interview helped me recognise my strengths and identify areas that require further development. I was able to connect technical concepts to practical project examples, but I also recognised the importance of communicating measurable results and explaining analytical decisions clearly.
 
